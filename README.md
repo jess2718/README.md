@@ -1,7 +1,7 @@
 # README.md
-<h3 align="center">A passionate frontend developer from India</h3>
+<h3 align="center"> ESTUDIANTE DE DESARROLLO DE SOFTWARE</h3>
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">TECNOLOGIAS QUE CONOZCO:</h3>
 <p align="left">
 </p>
 
